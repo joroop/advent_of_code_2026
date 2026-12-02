@@ -1,2 +1,2 @@
-(def raw-input (slurp "input.txt"))
+(def raw-input (slurp "day1.txt"))
 (println raw-input)
