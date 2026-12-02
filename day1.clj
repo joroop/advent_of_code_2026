@@ -4,9 +4,16 @@
 (def ids
   (->> (slurp "day1.txt")
        str/split-lines
-       (map parse-long)
-       frequencies
-       (sort-by second >)))
+       (map parse-long)))
 
-(println (take 1205 ids))
+(def top-three-ids-multiplied
+  (->> ids
+       frequencies
+       (sort-by second >)
+       (take 3)
+       (map first)
+       (apply *)))
+
+(println top-three-ids-multiplied)
+
 
